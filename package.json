@@ -1,0 +1,9 @@
+{
+  "name": "zuipbeker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "De Zuipbeker van de VEK en café Yucca",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
